@@ -1,0 +1,175 @@
+NAME=Singularity
+BPM=150
+SONG=assets/audio/bgmusic.wav
+LENGTH=12000
+
+# Format: BEAT, TYPE, X, Y
+# HARD — maximum BPM, relentless density, all obstacle types, tight corridors
+
+# ── Immediate danger ──────────────────────────────────────────────────────────
+1,  SPIKE,      500,    0
+1,  SPIKE,      540,    0
+2,  FLYING,     640, -120
+2,  COIN,       720,  -80
+3,  SPIKE,      840,    0
+3,  SPIKE_CEIL, 900,    0
+4,  SPIKE,     1000,    0
+4,  COIN,      1080,  -70
+
+# ── Sandwich corridor ─────────────────────────────────────────────────────────
+5,  SPIKE,      1200,   0
+5,  SPIKE_CEIL, 1240,   0
+5,  COIN,       1320, -60
+6,  FLYING,     1420,-130
+6,  SPIKE,      1520,   0
+7,  SPIKE,      1620,   0
+7,  SPIKE,      1660,   0
+7,  SPIKE_CEIL, 1700,   0
+8,  COIN,       1780, -75
+8,  BLOCK,      1860,   0
+
+# ── Flying gauntlet ───────────────────────────────────────────────────────────
+9,  FLYING,     1980,-110
+9,  SPIKE,      2060,   0
+10, FLYING,     2160,-140
+10, SPIKE_CEIL, 2220,   0
+10, COIN,       2300, -65
+11, SPIKE,      2400,   0
+11, SPIKE,      2440,   0
+11, FLYING,     2520,-120
+12, SPIKE,      2640,   0
+12, SPIKE_CEIL, 2700,   0
+
+# ── Block maze ────────────────────────────────────────────────────────────────
+13, BLOCK,      2820,   0
+13, SPIKE_CEIL, 2860,   0
+13, COIN,       2900,-110
+14, SPIKE,      3000,   0
+14, FLYING,     3080,-100
+15, BLOCK,      3200,   0
+15, SPIKE,      3280,   0
+15, COIN,       3320, -85
+16, SPIKE_CEIL, 3420,   0
+16, FLYING,     3500,-130
+17, SPIKE,      3620,   0
+17, SPIKE,      3660,   0
+17, SPIKE,      3700,   0
+
+# ── Coin trail respite ────────────────────────────────────────────────────────
+18, COIN,       3800, -60
+18, COIN,       3860, -80
+18, COIN,       3920,-100
+18, COIN,       3980, -80
+18, COIN,       4040, -60
+
+# ── Density escalation ────────────────────────────────────────────────────────
+19, SPIKE,      4140,   0
+19, SPIKE_CEIL, 4180,   0
+19, FLYING,     4260,-120
+20, SPIKE,      4380,   0
+20, BLOCK,      4460,   0
+20, COIN,       4500,-115
+21, SPIKE,      4620,   0
+21, SPIKE,      4660,   0
+21, SPIKE_CEIL, 4720,   0
+22, FLYING,     4840,-140
+22, COIN,       4920, -70
+23, SPIKE,      5040,   0
+23, SPIKE,      5080,   0
+23, BLOCK,      5160,   0
+24, SPIKE_CEIL, 5260,   0
+24, FLYING,     5340,-110
+24, COIN,       5420, -80
+
+# ── Sustained pressure ────────────────────────────────────────────────────────
+25, SPIKE,      5540,   0
+25, SPIKE,      5580,   0
+25, SPIKE,      5620,   0
+26, SPIKE_CEIL, 5720,   0
+26, FLYING,     5800,-130
+26, COIN,       5880, -75
+27, SPIKE,      6000,   0
+27, BLOCK,      6080,   0
+27, SPIKE_CEIL, 6140,   0
+28, FLYING,     6260,-120
+28, SPIKE,      6360,   0
+28, COIN,       6440, -65
+29, SPIKE,      6560,   0
+29, SPIKE,      6600,   0
+29, SPIKE_CEIL, 6660,   0
+30, FLYING,     6780,-100
+30, BLOCK,      6860,   0
+30, COIN,       6900,-110
+
+# ── Quad spike walls ─────────────────────────────────────────────────────────
+31, SPIKE,      7020,   0
+31, SPIKE,      7060,   0
+31, SPIKE,      7100,   0
+31, SPIKE,      7140,   0
+32, COIN,       7220, -80
+32, FLYING,     7300,-130
+33, SPIKE_CEIL, 7420,   0
+33, SPIKE,      7480,   0
+33, FLYING,     7560,-110
+34, SPIKE,      7680,   0
+34, SPIKE,      7720,   0
+34, SPIKE_CEIL, 7780,   0
+35, COIN,       7860, -70
+35, BLOCK,      7940,   0
+35, FLYING,     8020,-140
+
+# ── No mercy zone ─────────────────────────────────────────────────────────────
+36, SPIKE,      8140,   0
+36, SPIKE,      8180,   0
+36, SPIKE_CEIL, 8220,   0
+36, COIN,       8300, -65
+37, FLYING,     8400,-120
+37, SPIKE,      8500,   0
+37, SPIKE,      8540,   0
+38, SPIKE_CEIL, 8640,   0
+38, FLYING,     8720,-100
+38, BLOCK,      8800,   0
+39, SPIKE,      8920,   0
+39, SPIKE,      8960,   0
+39, COIN,       9040, -80
+40, SPIKE_CEIL, 9140,   0
+40, FLYING,     9220,-130
+
+# ── Pre-finale gauntlet ───────────────────────────────────────────────────────
+41, SPIKE,      9340,   0
+41, SPIKE,      9380,   0
+41, SPIKE,      9420,   0
+41, SPIKE,      9460,   0
+42, COIN,       9540, -75
+42, FLYING,     9620,-110
+42, SPIKE_CEIL, 9720,   0
+43, SPIKE,      9840,   0
+43, BLOCK,      9920,   0
+43, COIN,       9960,-115
+44, FLYING,    10060,-140
+44, SPIKE,     10160,   0
+44, SPIKE_CEIL,10220,   0
+45, SPIKE,     10340,   0
+45, SPIKE,     10380,   0
+45, FLYING,    10460,-120
+46, COIN,      10560, -70
+46, BLOCK,     10640,   0
+46, SPIKE_CEIL,10700,   0
+
+# ── FINALE ────────────────────────────────────────────────────────────────────
+47, SPIKE,     10820,   0
+47, SPIKE,     10860,   0
+47, SPIKE,     10900,   0
+47, SPIKE_CEIL,10960,   0
+48, FLYING,    11060,-130
+48, COIN,      11140, -80
+48, SPIKE,     11240,   0
+49, SPIKE,     11320,   0
+49, SPIKE_CEIL,11380,   0
+49, FLYING,    11460,-100
+50, SPIKE,     11580,   0
+50, SPIKE,     11620,   0
+50, COIN,      11700, -65
+51, BLOCK,     11800,   0
+51, SPIKE_CEIL,11860,   0
+51, SPIKE,     11940,   0

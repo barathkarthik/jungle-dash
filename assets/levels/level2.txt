@@ -1,0 +1,120 @@
+NAME=Neon Labyrinth
+BPM=128
+SONG=assets/audio/bgmusic.wav
+LENGTH=9000
+
+# Format: BEAT, TYPE, X, Y
+# Medium difficulty — faster BPM, denser obstacles, ceiling spikes introduced
+
+# ── Fast intro ────────────────────────────────────────────────────────────────
+1,  SPIKE,    600,    0
+2,  SPIKE,    760,    0
+2,  COIN,     840,  -80
+3,  FLYING,   960, -110
+3,  COIN,    1040,  -75
+4,  SPIKE,   1160,    0
+4,  SPIKE,   1200,    0
+
+# ── Ceiling spikes introduced ─────────────────────────────────────────────────
+5,  SPIKE_CEIL, 1360, 0
+5,  COIN,    1440,  -85
+6,  SPIKE,   1540,    0
+6,  SPIKE_CEIL, 1620, 0
+7,  FLYING,  1740, -120
+7,  COIN,    1820,  -70
+
+# ── Block walls ───────────────────────────────────────────────────────────────
+8,  BLOCK,   1960,    0
+8,  COIN,    2000, -110
+9,  SPIKE,   2120,    0
+9,  SPIKE_CEIL, 2180, 0
+10, FLYING,  2300, -100
+10, COIN,    2380,  -80
+
+# ── Rhythm triples ────────────────────────────────────────────────────────────
+11, SPIKE,   2500,    0
+11, SPIKE,   2540,    0
+11, COIN,    2620,  -90
+12, SPIKE_CEIL, 2700, 0
+12, FLYING,  2780, -130
+13, SPIKE,   2920,    0
+13, BLOCK,   3000,    0
+13, COIN,    3040, -115
+
+# ── Sandwich (ground + ceiling) ───────────────────────────────────────────────
+14, SPIKE,      3160,   0
+14, SPIKE_CEIL, 3200,   0
+14, COIN,       3280, -60
+15, FLYING,     3380, -100
+15, SPIKE,      3480,   0
+
+# ── Dense mid-section ────────────────────────────────────────────────────────
+16, SPIKE,   3620,    0
+16, SPIKE,   3660,    0
+16, SPIKE,   3700,    0
+17, COIN,    3780,  -80
+17, SPIKE_CEIL, 3860, 0
+17, FLYING,  3940, -110
+18, BLOCK,   4060,    0
+18, COIN,    4100, -120
+19, SPIKE,   4220,    0
+19, SPIKE_CEIL, 4300, 0
+20, FLYING,  4420, -140
+20, COIN,    4500,  -75
+
+# ── Coin trail + flying gauntlet ──────────────────────────────────────────────
+21, COIN,    4640,  -60
+21, COIN,    4700,  -80
+21, COIN,    4760, -100
+22, FLYING,  4860, -120
+22, SPIKE,   4960,    0
+23, SPIKE_CEIL, 5060, 0
+23, FLYING,  5140, -100
+24, SPIKE,   5260,    0
+24, BLOCK,   5340,    0
+
+# ── Long sprint ───────────────────────────────────────────────────────────────
+25, SPIKE,   5480,    0
+25, SPIKE,   5520,    0
+25, COIN,    5600,  -90
+26, SPIKE_CEIL, 5700, 0
+26, FLYING,  5780, -110
+27, SPIKE,   5920,    0
+27, SPIKE,   5960,    0
+27, COIN,    6040,  -80
+28, BLOCK,   6160,    0
+28, SPIKE_CEIL, 6220, 0
+29, FLYING,  6340, -120
+29, COIN,    6420,  -70
+30, SPIKE,   6540,    0
+30, SPIKE,   6580,    0
+30, SPIKE,   6620,    0
+31, COIN,    6700,  -85
+31, SPIKE_CEIL, 6800, 0
+32, FLYING,  6900, -130
+32, BLOCK,   7000,    0
+33, SPIKE,   7120,    0
+33, SPIKE,   7160,    0
+33, COIN,    7240,  -75
+34, SPIKE_CEIL, 7340, 0
+34, FLYING,  7420, -100
+35, SPIKE,   7540,    0
+35, SPIKE,   7580,    0
+
+# ── Final chaos ───────────────────────────────────────────────────────────────
+36, SPIKE,      7720,   0
+36, SPIKE_CEIL, 7760,   0
+36, COIN,       7840, -55
+37, FLYING,     7940, -120
+37, SPIKE,      8060,   0
+38, SPIKE,      8140,   0
+38, SPIKE,      8180,   0
+38, SPIKE_CEIL, 8240,   0
+39, COIN,       8320, -80
+39, FLYING,     8400, -110
+40, SPIKE,      8520,   0
+40, BLOCK,      8600,   0
+40, COIN,       8640, -110
+41, SPIKE,      8760,   0
+41, SPIKE_CEIL, 8820,   0
+42, SPIKE,      8900,   0

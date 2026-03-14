@@ -1,0 +1,27 @@
+# Compiled output
+out/
+
+# JavaFX SDK (large binary, user installs separately)
+libs/
+javafx-sdk-*/
+
+# Claude Code settings
+.claude/
+
+# Generated sounds (regenerate with SoundGenerator.java)
+assets/audio/
+
+# Score data (per-user)
+data/scores.txt
+
+# Build helper
+sources.txt
+SoundGenerator.class
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# OS
+.DS_Store
+Thumbs.db

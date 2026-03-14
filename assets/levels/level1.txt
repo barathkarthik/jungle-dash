@@ -1,0 +1,76 @@
+NAME=Void Passage
+BPM=110
+SONG=assets/audio/bgmusic.wav
+LENGTH=6000
+
+# Format: BEAT, TYPE, X, Y
+# TYPE:  SPIKE | SPIKE_CEIL | FLYING | BLOCK | COIN
+# Y:     0 = ground level, negative = above ground
+
+# ── Opening warmup (gentle intro) ────────────────────────────────────────────
+1,  SPIKE,   700,    0
+2,  COIN,    820,  -80
+3,  SPIKE,   980,    0
+4,  SPIKE,  1100,    0
+4,  COIN,   1180,  -90
+
+# ── First rhythm section ──────────────────────────────────────────────────────
+5,  BLOCK,  1320,    0
+5,  COIN,   1340, -100
+6,  SPIKE,  1480,    0
+7,  SPIKE,  1600,    0
+7,  COIN,   1680,  -75
+8,  FLYING, 1780, -120
+8,  COIN,   1860,  -80
+
+# ── Double spike pairs ────────────────────────────────────────────────────────
+9,  SPIKE,  2000,    0
+9,  SPIKE,  2040,    0
+10, COIN,   2120,  -95
+10, BLOCK,  2200,    0
+11, SPIKE,  2360,    0
+11, FLYING, 2440, -110
+12, COIN,   2540,  -70
+
+# ── Triple obstacle challenge ─────────────────────────────────────────────────
+13, SPIKE,  2700,    0
+13, SPIKE,  2740,    0
+13, SPIKE,  2780,    0
+14, COIN,   2860, -100
+14, FLYING, 2940, -130
+
+# ── Mid-level breather + coins ───────────────────────────────────────────────
+15, COIN,   3060,  -60
+15, COIN,   3120,  -80
+15, COIN,   3180, -100
+16, SPIKE,  3300,    0
+
+# ── Block gauntlet ────────────────────────────────────────────────────────────
+17, BLOCK,  3480,    0
+17, SPIKE,  3560,    0
+18, BLOCK,  3660,    0
+18, COIN,   3700, -110
+19, SPIKE,  3820,    0
+19, FLYING, 3900, -100
+
+# ── Final sprint ──────────────────────────────────────────────────────────────
+20, SPIKE,  4080,    0
+20, SPIKE,  4120,    0
+21, COIN,   4200,  -85
+21, FLYING, 4280, -120
+22, SPIKE,  4440,    0
+22, BLOCK,  4520,    0
+23, SPIKE,  4660,    0
+23, SPIKE,  4700,    0
+23, SPIKE,  4740,    0
+24, COIN,   4820,  -70
+24, FLYING, 4900, -100
+25, SPIKE,  5060,    0
+25, SPIKE,  5140,    0
+26, COIN,   5220,  -80
+26, BLOCK,  5300,    0
+27, SPIKE,  5460,    0
+27, FLYING, 5540, -110
+28, SPIKE,  5700,    0
+28, SPIKE,  5740,    0
+28, COIN,   5820,  -60
